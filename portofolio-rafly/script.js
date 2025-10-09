@@ -3,7 +3,7 @@ function showMesage() {
 }
 
 var i = 0;
-var txt = "Rafly Irsandi";
+var txt = " Saya Rafly Irsandi";
 var speed = 150;
 
 function typeWriter() {

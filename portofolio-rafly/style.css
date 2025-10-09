@@ -5,7 +5,7 @@ body {
 }
 
 /* Navbar styles */
-.main-haider {
+.main-header {
   position: fixed;
   top: 0;
   width: 100%;
@@ -22,20 +22,19 @@ nav ul {
   list-style: none;
   display: flex;
   gap: 15px;
-  margin: 30px;
+  margin: 30;
   padding: 0;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  padding: 30px;
+  padding: 5px 8px;
   border-radius: 4px;
-  transition: background-color 0.3s;
 }
 
 nav a:hover {
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba (255, 255, 255, 0.2);
 }
 
 main {
