@@ -40,3 +40,52 @@ nav a:hover {
 main {
   padding-top: 100px;
 }
+
+/* skills */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin: 3rem 20px;
+}
+
+.skill {
+  background-color: #f8f9fa;
+  padding: 2rem 1rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+}
+
+.skill i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.fa-html5 {
+  color: #e34c26;
+}
+
+.fa-css3-alt {
+  color: #1572b6;
+}
+
+.fa-js-square {
+  color: #f7df1e;
+}
+
+.fa-react {
+  color: #61dafb;
+}
+
+footer {
+  padding: 20px;
+  background-color: #1211ca;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
